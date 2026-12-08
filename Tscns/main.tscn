@@ -1,0 +1,153 @@
+[gd_scene format=3 uid="uid://5bdi8lnnsgpe"]
+
+[ext_resource type="Texture2D" uid="uid://dxgom8pyvegic" path="res://Assets/2026-09-05_16.57.32.png" id="1_e76bo"]
+[ext_resource type="PackedScene" uid="uid://brw6f0gga4dhc" path="res://Tscns/lennart.tscn" id="1_iobxm"]
+[ext_resource type="PackedScene" uid="uid://c7s63rjnw0xhm" path="res://Tscns/grass_block.tscn" id="2_048fc"]
+[ext_resource type="Script" uid="uid://btghse0hvgi6y" path="res://Scripts/the_card.gd" id="2_076ex"]
+[ext_resource type="PackedScene" uid="uid://duf2iuibl5c5f" path="res://Tscns/happy_birthday_text.tscn" id="3_xl40o"]
+[ext_resource type="PackedScene" uid="uid://bj5dyya8l25gm" path="res://Tscns/lennart_text.tscn" id="4_gimvt"]
+[ext_resource type="Texture2D" uid="uid://dvfwxy3swydar" path="res://Assets/grass_block_side.png" id="5_0ucl8"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_b013q"]
+size = Vector2(802, 13)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_vlovk"]
+size = Vector2(284, 104)
+
+[node name="main" type="Node2D" unique_id=1518528031]
+
+[node name="background" type="CanvasLayer" parent="." unique_id=1548867452]
+layer = 0
+
+[node name="minecraft_screenshot" type="Sprite2D" parent="background" unique_id=1175467397]
+position = Vector2(583, 309)
+scale = Vector2(0.63153714, 0.63153714)
+texture = ExtResource("1_e76bo")
+metadata/_edit_lock_ = true
+
+[node name="the_card" type="CanvasLayer" parent="." unique_id=1494477765]
+script = ExtResource("2_076ex")
+
+[node name="card_border" type="StaticBody2D" parent="the_card" unique_id=1775988440]
+position = Vector2(176, 50)
+
+[node name="ColorRect" type="ColorRect" parent="the_card/card_border" unique_id=279899614]
+offset_right = 10.0
+offset_bottom = 500.0
+color = Color(0.20784314, 0.29803923, 0.21960784, 1)
+metadata/_edit_group_ = true
+
+[node name="ColorRect4" type="ColorRect" parent="the_card/card_border" unique_id=1618804224]
+offset_left = 800.0
+offset_right = 810.0
+offset_bottom = 500.0
+color = Color(0.20784314, 0.29803923, 0.21960784, 1)
+metadata/_edit_group_ = true
+
+[node name="ColorRect2" type="ColorRect" parent="the_card/card_border" unique_id=2075855090]
+offset_left = 9.9999695
+offset_right = 19.99997
+offset_bottom = 790.0
+rotation = -1.5707964
+color = Color(0.20784314, 0.29803923, 0.21960784, 1)
+metadata/_edit_group_ = true
+
+[node name="ColorRect3" type="ColorRect" parent="the_card/card_border" unique_id=1714162087]
+offset_left = 10.0
+offset_top = 510.0
+offset_right = 20.0
+offset_bottom = 1300.0
+rotation = -1.5707964
+color = Color(0.20784314, 0.29803923, 0.21960784, 1)
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="the_card/card_border" unique_id=973740329]
+position = Vector2(402, 507.5)
+shape = SubResource("RectangleShape2D_b013q")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="the_card/card_border" unique_id=389974443]
+position = Vector2(808, 216)
+rotation = 1.5707964
+shape = SubResource("RectangleShape2D_b013q")
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="the_card/card_border" unique_id=499527580]
+position = Vector2(406, -9)
+shape = SubResource("RectangleShape2D_b013q")
+
+[node name="CollisionShape2D4" type="CollisionShape2D" parent="the_card/card_border" unique_id=1129544028]
+position = Vector2(0, 213)
+rotation = -1.5707964
+shape = SubResource("RectangleShape2D_b013q")
+
+[node name="ColorRect" type="ColorRect" parent="the_card" unique_id=1627360699]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -400.0
+offset_top = -250.0
+offset_right = 400.0
+offset_bottom = 250.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+color = Color(0.2963466, 0.41082668, 0.20347252, 0.67058825)
+metadata/_edit_lock_ = true
+
+[node name="lennart" parent="the_card" unique_id=223558383 instance=ExtResource("1_iobxm")]
+z_index = 8
+position = Vector2(222, 507)
+scale = Vector2(0.5, 0.5)
+
+[node name="happy_birthday_text" parent="the_card" unique_id=1715543272 instance=ExtResource("3_xl40o")]
+position = Vector2(582, 115)
+scale = Vector2(0.8, 0.8)
+
+[node name="CPUParticles2D" type="CPUParticles2D" parent="the_card/happy_birthday_text" unique_id=833789270]
+emitting = false
+amount = 50
+texture = ExtResource("5_0ucl8")
+one_shot = true
+speed_scale = 3.8
+explosiveness = 0.77
+randomness = 0.64
+lifetime_randomness = 0.06
+spread = 180.0
+gravity = Vector2(12, 980)
+initial_velocity_min = 118.81
+initial_velocity_max = 118.81
+angular_velocity_min = 356.43
+angular_velocity_max = 356.43
+orbit_velocity_min = -613.86
+orbit_velocity_max = 158.42
+radial_accel_min = 27.72
+radial_accel_max = 27.72
+tangential_accel_min = 8.7
+tangential_accel_max = 8.7
+damping_min = 0.18
+damping_max = 0.18
+angle_min = 470.5
+angle_max = 470.5
+
+[node name="lennart_text" parent="the_card" unique_id=699389572 instance=ExtResource("4_gimvt")]
+position = Vector2(810, 283)
+
+[node name="grass_block5" parent="the_card" unique_id=1443578737 instance=ExtResource("2_048fc")]
+position = Vector2(301, 454)
+
+[node name="grass_block6" parent="the_card" unique_id=1549495174 instance=ExtResource("2_048fc")]
+position = Vector2(810, 454)
+scale = Vector2(10, 2)
+
+[node name="grass_block" parent="the_card" unique_id=1219195452 instance=ExtResource("2_048fc")]
+position = Vector2(533, 325)
+
+[node name="birthday_apear_area" type="Area2D" parent="the_card" unique_id=1850326594]
+position = Vector2(893, 215)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="the_card/birthday_apear_area" unique_id=1068117879]
+position = Vector2(-64, -20)
+shape = SubResource("RectangleShape2D_vlovk")
+
+[connection signal="body_entered" from="the_card/birthday_apear_area" to="the_card" method="_on_birthday_apear_area_body_entered"]

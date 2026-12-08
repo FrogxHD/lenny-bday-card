@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://brw6f0gga4dhc"]
+
+[ext_resource type="Script" uid="uid://cpyhojg710xr2" path="res://Scripts/lennart_movement.gd" id="1_ykmw4"]
+[ext_resource type="Texture2D" uid="uid://dtvmfyu3pooco" path="res://Assets/Lennart placeholder?.png" id="2_ykmw4"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_lpp5k"]
+size = Vector2(81, 144)
+
+[node name="lennart" type="CharacterBody2D" unique_id=223558383]
+script = ExtResource("1_ykmw4")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1972178180]
+texture_filter = 1
+scale = Vector2(9, 9)
+texture = ExtResource("2_ykmw4")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1277400973]
+position = Vector2(-4.5, 0)
+shape = SubResource("RectangleShape2D_lpp5k")

@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://duf2iuibl5c5f"]
+
+[ext_resource type="Texture2D" uid="uid://b0f8ryad6fut0" path="res://Assets/birthday_mc_text.png" id="1_p7wbr"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_vlovk"]
+size = Vector2(659, 74)
+
+[node name="happy_birthday_text" type="StaticBody2D" unique_id=1715543272]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=739352147]
+texture = ExtResource("1_p7wbr")
+
+[node name="birthday_collision_box" type="CollisionShape2D" parent="." unique_id=1512787668]
+position = Vector2(0.5, 0)
+shape = SubResource("RectangleShape2D_vlovk")

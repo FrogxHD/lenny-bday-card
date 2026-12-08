@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://c7s63rjnw0xhm"]
+
+[ext_resource type="Texture2D" uid="uid://dvfwxy3swydar" path="res://Assets/grass_block_side.png" id="1_m8va8"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_b013q"]
+size = Vector2(16, 16)
+
+[node name="grass_block" type="StaticBody2D" unique_id=1549495174]
+scale = Vector2(2, 2)
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1376469050]
+texture_filter = 1
+scale = Vector2(1.5, 1.5)
+texture = ExtResource("1_m8va8")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1538771465]
+scale = Vector2(1.5, 1.5)
+shape = SubResource("RectangleShape2D_b013q")

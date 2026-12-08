@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://bj5dyya8l25gm"]
+
+[ext_resource type="Texture2D" uid="uid://bdxr3653xyd0o" path="res://Assets/Lennart_mc_text.png" id="1_ao5la"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_nl2ue"]
+size = Vector2(285, 54)
+
+[node name="lennart_text" type="StaticBody2D" unique_id=1715543272]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=739352147]
+texture = ExtResource("1_ao5la")
+
+[node name="birthday_collision_box" type="CollisionShape2D" parent="." unique_id=1512787668]
+position = Vector2(-3.5, -10)
+shape = SubResource("RectangleShape2D_nl2ue")
